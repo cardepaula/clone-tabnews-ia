@@ -1,0 +1,26 @@
+# AGENTS.md
+
+## Projeto
+
+Projeto de estudo do [curso.dev/ia](https://curso.dev/ia): um clone do [TabNews](https://www.tabnews.com.br) (site brasileiro de notícias e discussões para programadores), construído passo a passo seguindo o curso.
+
+Convenções:
+- Todo texto de UI e metadata em português brasileiro (`<html lang="pt-BR">`).
+- Identificadores no código também em português (ex.: `mostrarMensagem`, `botaoRef`).
+
+## Comandos
+
+- `npm run dev` — inicia o servidor de desenvolvimento
+- `npm run build` — build de produção
+- `npm run start` — serve o build de produção
+
+Antes de rodar lint ou testes, verifique os scripts existentes no `package.json` — não presuma que estejam configurados.
+
+Versão do Node definida em `.nvmrc`.
+
+## Arquitetura
+
+- Next.js com App Router, React e TypeScript em modo `strict`. Todas as rotas ficam em `app/`.
+- `app/layout.tsx` é o layout raiz; define a metadata e importa o CSS global.
+- Estilos em CSS puro (`app/globals.css`), sem framework de estilos nem biblioteca de componentes.
+- `tsconfig.json` não define alias de importação; use caminhos relativos.
