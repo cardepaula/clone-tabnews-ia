@@ -8,9 +8,18 @@ body {
   display: grid;
   place-items: center;
   padding: 2rem 1rem;
-  background: radial-gradient(circle at top, #e8efff 0%, #f5f7fb 45%, #eef1f7 100%);
+  background: radial-gradient(
+    circle at top,
+    #e8efff 0%,
+    #f5f7fb 45%,
+    #eef1f7 100%
+  );
   color: #1f2937;
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
 }
 
 main {
@@ -88,7 +97,9 @@ main {
   color: #fff;
   font-weight: 600;
   text-decoration: none;
-  transition: background 0.2s, transform 0.2s;
+  transition:
+    background 0.2s,
+    transform 0.2s;
 }
 
 .link-oficial:hover {

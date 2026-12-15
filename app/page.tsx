@@ -21,7 +21,10 @@ async function obterTotalDeConteudos(): Promise<number | null> {
 
     return Number.isInteger(total) ? total : null;
   } catch (erro) {
-    console.error("Não foi possível obter o total de conteúdos do TabNews.", erro);
+    console.error(
+      "Não foi possível obter o total de conteúdos do TabNews.",
+      erro,
+    );
     return null;
   }
 }
@@ -51,7 +54,8 @@ export default async function Home() {
             <strong className="total-numero">{totalFormatado}</strong>
           ) : (
             <span className="total-indisponivel">
-              Indisponível no momento. Recarregue a página para tentar novamente.
+              Indisponível no momento. Recarregue a página para tentar
+              novamente.
             </span>
           )}
         </p>

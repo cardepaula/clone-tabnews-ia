@@ -5,6 +5,7 @@
 Projeto de estudo do [curso.dev/ia](https://curso.dev/ia): um clone do [TabNews](https://www.tabnews.com.br) (site brasileiro de notícias e discussões para programadores), construído passo a passo seguindo o curso.
 
 Convenções:
+
 - Todo texto de UI e metadata em português brasileiro (`<html lang="pt-BR">`).
 - Identificadores no código também em português (ex.: `mostrarMensagem`, `botaoRef`).
 
