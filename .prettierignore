@@ -1,0 +1,9 @@
+# Ignore artifacts:
+.next
+out
+build
+package-lock.json
+next-env.d.ts
+
+# Ignore vendored agent skills:
+.agents
