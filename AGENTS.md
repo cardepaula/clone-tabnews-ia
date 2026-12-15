@@ -14,6 +14,9 @@ Convenções:
 - `npm run dev` — inicia o servidor de desenvolvimento
 - `npm run build` — build de produção
 - `npm run start` — serve o build de produção
+- `npm run lint` — verifica problemas de lint com ESLint
+- `npm run format` — formata os arquivos com Prettier
+- `npm run format:check` — verifica a formatação com Prettier sem alterar arquivos
 
 Antes de rodar lint ou testes, verifique os scripts existentes no `package.json` — não presuma que estejam configurados.
 
