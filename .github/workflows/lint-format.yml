@@ -1,0 +1,31 @@
+name: Lint e Formatação
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verificacoes:
+    name: ESLint e Prettier
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v7
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Rodar ESLint
+        run: npm run lint
+
+      - name: Verificar formatação com Prettier
+        if: ${{ !cancelled() }}
+        run: npm run format:check
