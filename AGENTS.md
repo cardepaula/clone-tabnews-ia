@@ -14,6 +14,7 @@ Convenções:
 - `npm run dev` — inicia o servidor de desenvolvimento
 - `npm run build` — build de produção
 - `npm run start` — serve o build de produção
+- `npm test` — faz o build, sobe o servidor de produção, roda os testes de integração com Vitest e encerra o servidor
 - `npm run lint` — verifica problemas de lint com ESLint
 - `npm run format` — formata os arquivos com Prettier
 - `npm run format:check` — verifica a formatação com Prettier sem alterar arquivos
@@ -27,4 +28,5 @@ Versão do Node definida em `.nvmrc`.
 - Next.js com App Router, React e TypeScript em modo `strict`. Todas as rotas ficam em `app/`.
 - `app/layout.tsx` é o layout raiz; define a metadata e importa o CSS global.
 - Estilos em CSS puro (`app/globals.css`), sem framework de estilos nem biblioteca de componentes.
+- Testes de integração em `tests/` com Vitest; `tests/configuracao-global.ts` sobe o servidor de produção em uma porta livre e o encerra ao final.
 - `tsconfig.json` não define alias de importação; use caminhos relativos.
