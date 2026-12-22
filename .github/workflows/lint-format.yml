@@ -1,4 +1,4 @@
-name: Lint e Formatação
+name: Lint, Formatação e Testes
 
 on:
   pull_request:
@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   verificacoes:
-    name: ESLint e Prettier
+    name: ESLint, Prettier e Testes
     runs-on: ubuntu-latest
     steps:
       - name: Checkout do código
@@ -29,3 +29,7 @@ jobs:
       - name: Verificar formatação com Prettier
         if: ${{ !cancelled() }}
         run: npm run format:check
+
+      - name: Rodar testes
+        if: ${{ !cancelled() }}
+        run: npm test
