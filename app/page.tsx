@@ -40,7 +40,7 @@ export default async function Home() {
     <main>
       <Confete />
       <section className="cartao">
-        <span className="selo">Em manutenção</span>
+        <span className="selo">Em construção</span>
         <h1 className="frase">
           Estamos neste exato momento reconstruindo o TabNews, um lugar na
           internet para quem trabalha com tecnologia e precisa consumir
