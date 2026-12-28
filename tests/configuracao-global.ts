@@ -3,6 +3,7 @@ import { createServer } from "node:net";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { TestProject } from "vitest/node";
+import { carregarVariaveisDeAmbiente } from "./ambiente";
 
 declare module "vitest" {
   export interface ProvidedContext {
@@ -134,6 +135,8 @@ async function encerrarServidor(processo: ChildProcess): Promise<void> {
 }
 
 export default async function configurar(projeto: TestProject) {
+  carregarVariaveisDeAmbiente();
+
   const porta = await obterPortaLivre();
   const urlBase = `http://127.0.0.1:${porta}`;
   const processo = iniciarServidor(porta);
