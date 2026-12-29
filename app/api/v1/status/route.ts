@@ -12,7 +12,7 @@ export async function GET() {
 
   try {
     const [linhaDeVersao] = await consultar<LinhaDeVersao>(
-      "SELECT '18.0' AS server_version;",
+      "SHOW server_version;",
     );
     const [linhaDeMaximoDeConexoes] = await consultar<LinhaDeMaximoDeConexoes>(
       "SHOW max_connections;",
